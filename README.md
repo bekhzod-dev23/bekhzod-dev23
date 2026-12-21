@@ -10,11 +10,26 @@
 ### 🧑‍💻 About me
 
 - 🌍 Based in **Tashkent, Uzbekistan**
+- 🎓 Bachelor's graduate of **Gachon University** (South Korea 🇰🇷) — double major in **Software Engineering** and **Business Management Administration**
+- 💼 **4+ years** of remote work experience, plus part-time work at Gachon University during my studies
 - ⚙️ I build full stack web applications — from responsive UIs to secure, well-structured backends
 - 🔐 Backend focus: **NestJS**, REST APIs, authentication & role-based access (JWT, guards), file uploads, pagination
 - 🎨 Frontend focus: **React**, clean component architecture, responsive design with Tailwind & SASS
+- 🤖 AI / LLM: integrating large language models into real products — AI chatbots, LLM-powered features and API integrations
 - 🌱 Currently deepening my skills in system design, testing and DevOps
 - 🤝 Open to collaboration, freelance projects and full-time opportunities
+
+---
+
+### 🎓 Education
+
+**Gachon University** — Seongnam, South Korea  
+Bachelor's degree · Double major: **Software Engineering** & **Business Management Administration**
+
+### 💼 Experience
+
+- **Remote work** — 4+ years
+- **Gachon University** — part-time, alongside my studies
 
 ---
 
@@ -30,6 +45,14 @@
 
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,python&theme=dark" />
+</p>
+
+**AI / LLM**
+
+<p>
+  <img src="https://img.shields.io/badge/LLM_Integration-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI_Chatbots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
 </p>
 
 **Databases & Tools**
