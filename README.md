@@ -11,7 +11,7 @@
 
 - 🌍 Based in **Tashkent, Uzbekistan**
 - 🎓 Bachelor's graduate of **Gachon University** (South Korea 🇰🇷) — double major in **Software Engineering** and **Business Management Administration**
-- 💼 **4+ years** of experience — remote work, part-time **Full Stack Developer** at **Glotech Company** (South Korea) and **IT Support** at Gachon University
+- 💼 **5+ years** of experience — **Full Stack Developer** at **Abstract IT Company** (Tashkent) and **Glotech Company** (South Korea), remote work and **IT Support** at Gachon University
 - ⚙️ I build full stack web applications — from responsive UIs to secure, well-structured backends
 - 🔐 Backend focus: **NestJS**, REST APIs, authentication & role-based access (JWT, guards), file uploads, pagination
 - 🎨 Frontend focus: **React**, clean component architecture, responsive design with Tailwind & SASS
@@ -28,6 +28,7 @@ Bachelor's degree · Double major: **Software Engineering** & **Business Managem
 
 ### 💼 Experience
 
+- **Full Stack Developer** · Abstract IT Company, Tashkent — 2024 – 2025
 - **Full Stack Developer** · Glotech Company, South Korea — part-time · 2022 – 2024
 - **Remote work** — 2020 – 2024
 - **IT Support** · Gachon University — part-time, alongside my studies
