@@ -11,7 +11,7 @@
 
 - 🌍 Based in **Tashkent, Uzbekistan**
 - 🎓 Bachelor's graduate of **Gachon University** (South Korea 🇰🇷) — double major in **Software Engineering** and **Business Management Administration**
-- 💼 **4+ years** of remote work experience, plus part-time **IT Support** at Gachon University during my studies
+- 💼 **4+ years** of experience — remote work, part-time **Full Stack Developer** at **Glotech Company** (South Korea) and **IT Support** at Gachon University
 - ⚙️ I build full stack web applications — from responsive UIs to secure, well-structured backends
 - 🔐 Backend focus: **NestJS**, REST APIs, authentication & role-based access (JWT, guards), file uploads, pagination
 - 🎨 Frontend focus: **React**, clean component architecture, responsive design with Tailwind & SASS
@@ -28,7 +28,8 @@ Bachelor's degree · Double major: **Software Engineering** & **Business Managem
 
 ### 💼 Experience
 
-- **Remote work** — 4+ years
+- **Full Stack Developer** · Glotech Company, South Korea — part-time · 2022 – 2024
+- **Remote work** — 2020 – 2024
 - **IT Support** · Gachon University — part-time, alongside my studies
 
 ---
@@ -81,7 +82,7 @@ Bachelor's degree · Double major: **Software Engineering** & **Business Managem
 
 <p>
   <a href="https://github.com/bekhzod-dev23"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <!-- LinkedIn / Telegram badges go here -->
+  <a href="https://www.linkedin.com/in/bekhzod-isomiddinov-a939aa457/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 <p align="center">
